@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Evaluasi 1</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="card">
+        <!-- Image Grid Section -->
+        <div class="image-grid">
+            <img src="../assets/gambar_itenas.jpeg" alt="ITENAS">
+            <img src="../assets/gambar_itenas.jpeg" alt="ITENAS">
+            <img src="../assets/gambar_itenas.jpeg" alt="ITENAS">
+            <img src="../assets/gambar_itenas.jpeg" alt="ITENAS">
+            <img src="../assets/gambar_itenas.jpeg" alt="ITENAS">
+            <img src="../assets/gambar_itenas.jpeg" alt="ITENAS">
+        </div>
+
+        <!-- Content Section -->
+        <div class="content">
+            <!-- Navigation Sidebar -->
+            <div class="sidebar">
+                <a href="index.html" class="nav-link">Home</a>
+                <hr>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <hr>
+                <a href="calculator.html" class="nav-link">Calculator</a>
+                <hr>
+                <a href="garis_hidup.html" class="nav-link">Garis Hidup</a>
+            </div>
+
+            <!-- Main Content -->
+            <div class="main-content" id="mainContent">
+                <div class="menu-wrapper">
+                    <table class="menu-table">
+                    <tr>
+                        <th>No</th>
+                        <th>Makanan/Minuman</th>
+                        <th>Harga</th>
+                        <th>Pesan</th>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>Bakso Istimewa</td>
+                        <td>@ Rp 12000</td>
+                        <td><input type="number" id="pesan1" value="0" min="0" oninput="hitungTotal()"></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Soto Spesial</td>
+                        <td>@ Rp 10000</td>
+                        <td><input type="number" id="pesan2" value="0" min="0" oninput="hitungTotal()"></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Mie Ayam Super</td>
+                        <td>@ Rp 15000</td>
+                        <td><input type="number" id="pesan3" value="0" min="0" oninput="hitungTotal()"></td>
+                    </tr>
+                    <tr class="summary-row">
+                        <td colspan="3" style="text-align:right; font-weight:bold;">Jumlah Total</td>
+                        <td><input type="text" id="jumlahTotal" value="0" readonly></td>
+                    </tr>
+                    <tr class="summary-row">
+                        <td colspan="3" style="text-align:right; font-weight:bold;">Diskon</td>
+                        <td><input type="text" id="diskon" value="0" readonly></td>
+                    </tr>
+                    <tr class="summary-row">
+                        <td colspan="3" style="text-align:right; font-weight:bold;">Jumlah Bayar</td>
+                        <td><input type="text" id="jumlahBayar" value="0" readonly></td>
+                    </tr>
+                    </table>
+                    <button class="reset-btn" onclick="resetMenu()">Reset</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Section -->
+        <div class="footer">
+            <p class="nim">280224</p>
+            <p class="info">Sistem Informasi | ITENAS 2024</p>
+        </div>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

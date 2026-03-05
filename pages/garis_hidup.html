@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garis Hidup - Evaluasi 1</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="card">
+        <div class="image-grid">
+            <img src="../assets/gambar_itenas.jpeg" alt="ITENAS">
+            <img src="../assets/gambar_itenas.jpeg" alt="ITENAS">
+            <img src="../assets/gambar_itenas.jpeg" alt="ITENAS">
+            <img src="../assets/gambar_itenas.jpeg" alt="ITENAS">
+            <img src="../assets/gambar_itenas.jpeg" alt="ITENAS">
+            <img src="../assets/gambar_itenas.jpeg" alt="ITENAS">
+        </div>
+
+        <div class="content">
+            <div class="sidebar">
+                <a href="index.html" class="nav-link">Home</a>
+                <hr>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <hr>
+                <a href="calculator.html" class="nav-link">Calculator</a>
+                <hr>
+                <a href="garis_hidup.html" class="nav-link">Garis Hidup</a>
+            </div>
+
+            <div class="main-content" id="mainContent">
+                <div class="garis-hidup">
+                    <h2>Program Garis Hidup Tanggal Lahir</h2>
+                    <p class="gh-desc">Program ini merupakan program untuk mendeskripsikan karakter anda berdasarkan tanggal lahir yang kemudian hasilnya akan dikategorikan sebagai Garis Lahir 1 sampai 9.</p>
+                    <p class="gh-desc">Angka-angka dalam tanggal lahir Anda menyimpan banyak makna. Jumlahkan sampai menjadi satu angka, lalu lihat artinya? (misalnya Anda lahir tanggal 25 desember 1998, 25 + 12 + 1998 = 2 + 5 + 1 + 2 + 1 + 9 + 9 + 8 = 36 = 3 + 6 = 9)</p>
+
+                    <h3>Ayo Cari Tahu Kepribadian Kamu !</h3>
+
+                    <div class="gh-form">
+                        <div class="gh-row">
+                            <label>Masukkan Tanggal Lahir Anda</label>
+                            <span>:</span>
+                            <select id="ghTanggal">
+                                <script>
+                                    for (var i = 1; i <= 31; i++) {
+                                        document.write('<option value="' + i + '">' + i + '</option>');
+                                    }
+                                </script>
+                            </select>
+                        </div>
+
+                        <div class="gh-row">
+                            <label>Masukkan Bulan Lahir Anda</label>
+                            <span>:</span>
+                            <select id="ghBulan">
+                                <option value="1">Januari</option>
+                                <option value="2">Februari</option>
+                                <option value="3">Maret</option>
+                                <option value="4">April</option>
+                                <option value="5">Mei</option>
+                                <option value="6">Juni</option>
+                                <option value="7">Juli</option>
+                                <option value="8">Agustus</option>
+                                <option value="9">September</option>
+                                <option value="10">Oktober</option>
+                                <option value="11">November</option>
+                                <option value="12">Desember</option>
+                            </select>
+                        </div>
+
+                        <div class="gh-row">
+                            <label>Masukkan Tahun Lahir Anda</label>
+                            <span>:</span>
+                            <select id="ghTahun">
+                                <script>
+                                    for (var y = 2000; y <= 2010; y++) {
+                                        document.write('<option value="' + y + '">' + y + '</option>');
+                                    }
+                                </script>
+                            </select>
+                        </div>
+
+                        <div class="gh-buttons">
+                            <button class="btn-gh" onclick="hitungGarisHidup()">kirim</button>
+                            <button class="btn-gh" onclick="resetGarisHidup()">reset</button>
+                        </div>
+                    </div>
+
+                    <h3 class="gh-output-title">Output</h3>
+
+                    <div class="gh-output">
+                        <div class="gh-output-row">
+                            <label>Tanggal</label>
+                            <span>:</span>
+                            <input type="text" id="outTanggal" readonly>
+                        </div>
+                        <div class="gh-output-row">
+                            <label>Bulan</label>
+                            <span>:</span>
+                            <input type="text" id="outBulan" readonly>
+                        </div>
+                        <div class="gh-output-row">
+                            <label>Tahun</label>
+                            <span>:</span>
+                            <input type="text" id="outTahun" readonly>
+                        </div>
+                        <div class="gh-output-row">
+                            <label>Hasil 1</label>
+                            <span>:</span>
+                            <input type="text" id="outHasil1" readonly>
+                        </div>
+                        <div class="gh-output-row">
+                            <label>Hasil 2</label>
+                            <span>:</span>
+                            <input type="text" id="outHasil2" readonly>
+                        </div>
+                        <div class="gh-output-row">
+                            <label>Hasil Akhir</label>
+                            <span>:</span>
+                            <input type="text" id="outHasilAkhir" readonly>
+                        </div>
+                    </div>
+
+                    <!-- Deskripsi Kepribadian -->
+                    <div id="ghHasilDeskripsi" class="gh-hasil-deskripsi" style="display: none;">
+                        <h2 id="ghJudulDeskripsi"></h2>
+                        <div id="ghDeskripsi" class="gh-deskripsi-text"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Section -->
+        <div class="footer">
+            <p class="nim">280224</p>
+            <p class="info">Sistem Informasi | ITENAS 2024</p>
+        </div>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

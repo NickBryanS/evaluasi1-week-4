@@ -1,0 +1,392 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    background-image: url('../assets/logo_itenas.jpeg');
+    background-repeat: repeat;
+    background-size: 200px 200px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Card */
+.card {
+    width: 750px;
+    border: 9px solid #6b2d2d;
+    background-color: #d4a017;
+    margin: 20px auto;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 0;
+}
+
+.image-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Content Section */
+.content {
+    display: flex;
+    padding: 5px 10px 10px 10px;
+    min-height: 100px;
+    gap: 15px;
+    
+    
+}
+
+/* Sidebar Navigation */
+.sidebar {
+    width: 140px;
+    flex-shrink: 0;
+}
+
+.sidebar .nav-link {
+    display: block;
+    color: #450276;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 10px;
+    font-style: normal;
+    text-align: center;
+}
+
+.sidebar .nav-link:hover {
+    text-decoration: underline;
+}
+
+.sidebar hr {
+    border: none;
+    border-top: 3px solid #333;
+    margin: 0;
+}
+
+/* Main Content Area */
+.main-content {
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    padding-top: 5px;
+}
+
+.main-content p {
+    font-size: 15px;
+    color: #000;
+}
+
+#shoutBtn {
+    background-color: #000;
+    color: #f6b81c;
+    border: 2px solid #ffffff;
+    padding: 30px;
+    cursor: pointer;
+    font-size: 12px;
+    margin-left: 5px;
+    outline: 1px solid #555;
+}
+
+#shoutBtn:hover {
+    background-color: #333;
+}
+
+/* Menu Table */
+.menu-table {
+    border-collapse: collapse;
+    background-color: #ffd900;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #000;
+}
+
+.menu-table th, 
+.menu-table td {
+    border: 1.5px solid #cc9900;
+    padding: 1px 1px;
+    text-align: left;
+}
+
+.menu-table th {
+    font-weight: normal; 
+}
+
+.menu-table td {
+    background-color: #ffd900;
+}
+
+.menu-table .summary-row td:first-child {
+    font-weight: normal !important; 
+}
+
+.menu-table input[type="number"], 
+.menu-table input[type="text"] {
+    width: 80px;
+    padding: 2px 4px;
+    border: 1px solid #999; 
+    background-color: #ffffff;
+    font-size: 14px;
+    color: #000;
+    height: 20px;
+}
+
+.menu-table input[type="number"]::-webkit-inner-spin-button,
+.menu-table input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.reset-btn {
+    background-color: #000000; 
+    color: #ffff00;
+    border: 2px outset #fefefe;
+    padding: 4px 35px;
+    margin: 0 3px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.reset-btn:active {
+    border: 2px inset #ffffff;
+}
+
+/* Menu Content Wrapper */
+.menu-wrapper {
+    display: inline-flex;
+    background-color: #f0f0f0; 
+    border: 1.5px solid #cc9900; 
+    align-items: center; 
+}
+
+/* Simple Calculator */
+.simple-calc {
+    width: 100%;
+}
+
+.calc-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.calc-row input[type="number"],
+.calc-row input[type="text"] {
+    width: 80px;
+    padding: 3px 6px;
+    font-size: 14px;
+    border: 1px solid #333;
+    background-color: #fff;
+    border-radius: 2px;
+}
+
+.calc-row select {
+    padding: 4px 6px;
+    font-size: 14px;
+    border: 1px solid #333;
+    cursor: pointer;
+    background-color: #fff;
+    border-radius: 5px;
+}
+
+.sama-dengan {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.calc-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-hitung {
+    background-color: #000000;
+    color: #ffff00;
+    border: 2px outset #fefefe;
+    padding: 4px 35px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.btn-hitung:active {
+    border: 2px inset #ffffff;
+}
+
+.btn-reset-calc {
+    background-color: #000000;
+    color: #ffff00;
+    border: 2px outset #fefefe;
+    padding: 4px 35px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.btn-reset-calc:active {
+    border: 2px inset #ffffff;
+}
+
+/* Footer */
+.footer {
+    background-color: #c99400;
+    text-align: center;
+    padding: 8px 0;
+    border-top: 1px solid #a07800;
+}
+
+.footer .nim {
+    font-size: 15px;
+    color: #000;
+}
+
+.footer .info {
+    font-size: 14px;
+    color: #000;
+}
+
+/* Garis Hidup Page */
+.garis-hidup {
+    width: 100%;
+}
+
+.garis-hidup h2 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.garis-hidup h3 {
+    font-size: 18px;
+    font-weight: bold;
+    font-style: normal;
+    margin: 15px 0 10px 0;
+    border-bottom: 2px solid #333;
+    padding-bottom: 8px;
+}
+
+.gh-desc {
+    font-size: 14px;
+    color: #000;
+    margin-bottom: 8px;
+    line-height: 1.4;
+    padding-left: 40px;
+}
+
+.gh-form {
+    margin-bottom: 10px;
+}
+
+.gh-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.gh-row label {
+    width: 250px;
+    font-size: 14px;
+    text-align: left;
+    padding-left: 60px;
+}
+
+.gh-row select {
+    padding: 3px 6px;
+    font-size: 14px;
+    border: 1px solid #333;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.gh-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.btn-gh {
+    background-color: #e0e0e0;
+    color: #000;
+    border: 2px outset #fff;
+    padding: 1px 8px;
+    cursor: pointer;
+    font-size: 13px;
+    border-radius: 2px;
+}
+
+.btn-gh:active {
+    border: 2px inset #fff;
+}
+
+.gh-output-title {
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding-top: 10px;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.gh-output {
+    margin-bottom: 10px;
+}
+
+.gh-output-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0;
+    padding-left: 60px;
+}
+
+.gh-output-row label {
+    width: 120px;
+    font-size: 14px;
+    font-style: normal;
+}
+
+.gh-output-row input[type="text"] {
+    width: 250px;
+    padding: 2px 6px;
+    font-size: 14px;
+    border: 1px solid #999;
+    background-color: #fff;
+    border-radius: 3px;
+}
+
+.gh-hasil-deskripsi {
+    margin-top: 20px;
+    border-top: 2px solid #333;
+    padding-top: 15px;
+}
+
+.gh-hasil-deskripsi h2 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.gh-deskripsi-text p {
+    font-size: 14px;
+    color: #000;
+    line-height: 1.6;
+    margin-bottom: 12px;
+    text-align: justify;
+    padding-left: 30px;
+}
